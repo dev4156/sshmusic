@@ -1,12 +1,12 @@
 # <sub><img src="assets/app-icon.png" width="30" height="30" align="top" alt=""></sub>&nbsp;SSH Music
 
-Play your music offline on Windows and Android. Import files on your PC, organize them into playlists, and use your own SSH server to sync them to your phone or Android car stereo. You can also use SSH Music on a single device without a server.
+Play your music offline on Windows, Linux and Android. Import files on your PC, organize them into playlists, and use your own SSH server to sync them to your phone or Android car stereo. You can also use SSH Music on a single device without a server.
 
 [Download and install](#download-and-install) · [Android](#android) · [Sync your library](#sync-your-library) · [Privacy](PRIVACY.md) · [License](LICENSE.md)
 
 ![Windows player with playlists, track actions and an audio visualization](assets/desktop-screenshot.png)
 
-*The screenshots show the Russian interface with a demo library. The music files shown are not included.*
+*These screenshots use English labels and a demo library. Version 0.2.17 has a Russian interface. The demo tracks are not included.*
 
 ## Download and install
 
@@ -15,11 +15,12 @@ Open **Releases** on this repository, select **SSH Music 0.2.17**, and expand **
 | Device | Download | Installation |
 | --- | --- | --- |
 | Windows x64 | `SSH-Music-0.2.17-Windows-x64.zip` | Extract the entire ZIP into a folder and run `ssh_music.exe`. Keep the accompanying folders and DLLs together. |
+| Linux x64 | `SSH-Music-0.2.17-Linux-x64.AppImage` | Make the AppImage executable and run it. See [Linux](#linux) for dependencies. |
 | Android 6.0 or later | `SSH-Music-0.2.17-Android-armv7-arm64-x64.apk` | Open the APK in Files and follow the installation prompts. The same APK supports ARMv7, ARM64 and x86-64. |
 
 ## Start listening
 
-1. Select **Добавить файлы** on Windows or tap **+** on Android. Choose MP3, AAC, M4A, WAV, FLAC, WebM, Opus or Ogg files. Playback depends on the codecs available on your device.
+1. Select **Добавить файлы** on Windows or Linux, or tap **+** on Android. Choose MP3, AAC, M4A, WAV, FLAC, WebM, Opus or Ogg files. Playback depends on the codecs available on your device.
 2. Select a track to start playback. Open **Текущий плейлист** to see what comes next. On narrow screens, tap **⋮** for track actions.
 3. To save a clip, choose the scissors icon, **Экспорт фрагмента**. Adjust the start and end, preview the selection and optionally fade either end. Export creates a separate 320 kbps MP3.
 
@@ -49,6 +50,19 @@ Tap the speaker to mute or restore the volume. Playback controls are also availa
 - Use the mouse wheel over the volume control. Click the speaker to mute.
 - Switch to compact mode or pin the player above other windows. Closing the window sends the player to the tray. Press **Ctrl+Q** to quit.
 - Paste a YouTube link into the search field to import audio you have permission to download. For a video in a playlist, choose one video or the playlist. The activity log shows progress and lets you stop the import.
+
+## Linux
+
+Install GTK 3, GStreamer with plugins for your audio formats, and libsecret. Saving SFTP credentials requires a Secret Service provider such as GNOME Keyring. NetworkManager and D-Bus provide connectivity updates.
+
+From the download folder, run the following commands.
+
+```sh
+chmod +x SSH-Music-0.2.17-Linux-x64.AppImage
+./SSH-Music-0.2.17-Linux-x64.AppImage
+```
+
+If FUSE is unavailable, start the AppImage with `--appimage-extract-and-run`.
 
 ## Sync your library
 

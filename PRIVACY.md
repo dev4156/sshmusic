@@ -2,16 +2,16 @@
 
 Last updated December 19, 2026
 
-This policy applies to SSH Music for Windows and Android. You can import and play local music without creating an account or connecting to a server. You choose whether to synchronize your library with an SSH server.
+This policy applies to SSH Music for Windows, Linux and Android. You can import and play local music without creating an account or connecting to a server. You choose whether to synchronize your library with an SSH server.
 
 ## Information SSH Music handles
 
 - **Music and playlists.** SSH Music reads files you select and keeps local copies of imported audio. It stores track titles, artists, file details, playlist membership and changes, including moves to the trash. For YouTube imports, it can also store the source video ID.
 - **Playback.** The player records listens and skips and remembers your playback preferences, last track, playlist and position. Visualizations and clip previews process audio on the device.
 - **Settings and connection details.** If you configure synchronization, SSH Music stores the server address, port, username, remote path, host key fingerprint, authentication details and library key using the platform's secure storage. Local settings include appearance, startup and notification preferences.
-- **Activity.** Sync history can show file names, actions, timestamps and errors. The Windows import log shows the status of YouTube downloads.
+- **Activity.** Sync history can show file names, actions, timestamps and errors. The desktop import log shows the status of YouTube downloads.
 - **System controls.** Track information can appear in the Windows taskbar and tray or in Android media controls, including on the lock screen depending on system settings. You can disable the Android player notification in settings.
-- **Import and export.** The app reads the files you choose. It writes exported tracks and clips to the destination you select. If you use the Windows link button with an empty search field, the app reads clipboard text to look for a YouTube link.
+- **Import and export.** The app reads the files you choose. It writes exported tracks and clips to the destination you select. If you use the desktop link button with an empty search field, the app reads clipboard text to look for a YouTube link.
 
 SSH Music does not require a developer-operated account or send your library to a developer-operated sync service. The app does not sell user data or use it for advertising.
 
@@ -25,7 +25,7 @@ If you export a connection file, it can include a private SSH key and the librar
 
 ## Requests to YouTube and Google
 
-On Windows, entering a supported YouTube URL can start an import automatically. SSH Music uses bundled tools to request video or playlist information and download audio from YouTube and related media servers. These services can receive the requested URLs, video identifiers and standard connection information such as your IP address. Their own policies apply. [Google Privacy Policy](https://policies.google.com/privacy)
+On Windows and Linux, entering a supported YouTube URL can start an import automatically. SSH Music uses bundled tools to request video or playlist information and download audio from YouTube and related media servers. These services can receive the requested URLs, video identifiers and standard connection information such as your IP address. Their own policies apply. [Google Privacy Policy](https://policies.google.com/privacy)
 
 ## Retention and your controls
 
